@@ -67,12 +67,12 @@ I build production RAG and agentic systems at Onelogica in India. I hold the Sno
 
 <!-- activity:start -->
 **Code**
-- [optional-medium: Update mirror health](https://github.com/GreatHavoc/optional-medium/commit/bbb6ec4d178d6f0dcd267b36f19e21a083b741c2) - 2026-12-09
+- [battle-training-air-bot: Add invoicelite-air battle.training Air controller (V3) with honest live record](https://github.com/GreatHavoc/battle-training-air-bot/commit/16752246af67f5ab8e8bd955184644ba48d7a9b6) - 2026-12-11
+- [optional-medium: Update mirror health](https://github.com/GreatHavoc/optional-medium/commit/0832267bf74cd7b42fdd9399e22511fd03a5f12f) - 2026-12-10
 - [RealTime-Object-Detection-Model: Add README for the object-detection demo](https://github.com/GreatHavoc/RealTime-Object-Detection-Model/commit/dd7a20050bbc07dedce1cd3014d2e409b9d4a80a) - 2026-11-17
 - [azure-agent-backend-case-study: Document the Azure AI agent control-plane architecture](https://github.com/GreatHavoc/azure-agent-backend-case-study/commit/1e89b8681dd421ef42cc0ee435864302284ff24d) - 2026-11-17
 - [AutFin: Ignore runtime data directory](https://github.com/GreatHavoc/AutFin/commit/106ef46634ff6f86f210643bc9a93138abd8ce0a) - 2026-11-17
 - [snowflake-cost-dashboard: Readme Updated](https://github.com/GreatHavoc/snowflake-cost-dashboard/commit/611bec91216f514fd48bfa9c9957dbcbec13bbe8) - 2026-04-17
-- [sf-migration-toolkit: Addded checkpoints to resume from a corrupted state](https://github.com/GreatHavoc/sf-migration-toolkit/commit/daf85ba83f5f2778ea4c64de65656bd38d194a35) - 2026-04-05
 
 **Writing**
 - [I Wired Snowflake’s Cortex Agents to My Front-End. Here’s Every Wall I Hit.](https://medium.com/it-chronicles/i-wired-snowflakes-cortex-agents-to-my-front-end-here-s-every-wall-i-hit-91a615ad4f9a?source=rss-cd6d054e0c5a------2) - 2026-04-04
