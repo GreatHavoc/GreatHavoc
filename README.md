@@ -67,8 +67,8 @@ I build production RAG and agentic systems at Onelogica in India. I hold the Sno
 
 <!-- activity:start -->
 **Code**
-- [battle-training-air-bot: Add invoicelite-air battle.training Air controller (V3) with honest live record](https://github.com/GreatHavoc/battle-training-air-bot/commit/16752246af67f5ab8e8bd955184644ba48d7a9b6) - 2026-12-11
-- [optional-medium: Update mirror health](https://github.com/GreatHavoc/optional-medium/commit/0832267bf74cd7b42fdd9399e22511fd03a5f12f) - 2026-12-10
+- [optional-medium: Update mirror health](https://github.com/GreatHavoc/optional-medium/commit/98a56cd82863f15de29eb75cec85177e7cd1c4c9) - 2026-12-11
+- [battle-training-air-bot: Sync repo to live bot v4: draft lance/warden/warden (68W-28L local, 14W-6L head-](https://github.com/GreatHavoc/battle-training-air-bot/commit/27a45072f64a4d25d38272fcb8607acd2435ce6b) - 2026-12-11
 - [RealTime-Object-Detection-Model: Add README for the object-detection demo](https://github.com/GreatHavoc/RealTime-Object-Detection-Model/commit/dd7a20050bbc07dedce1cd3014d2e409b9d4a80a) - 2026-11-17
 - [azure-agent-backend-case-study: Document the Azure AI agent control-plane architecture](https://github.com/GreatHavoc/azure-agent-backend-case-study/commit/1e89b8681dd421ef42cc0ee435864302284ff24d) - 2026-11-17
 - [AutFin: Ignore runtime data directory](https://github.com/GreatHavoc/AutFin/commit/106ef46634ff6f86f210643bc9a93138abd8ce0a) - 2026-11-17
