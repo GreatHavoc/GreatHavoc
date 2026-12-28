@@ -67,15 +67,15 @@ I build production RAG and agentic systems at Onelogica in India. I hold the Sno
 
 <!-- activity:start -->
 **Code**
-- [optional-medium: Update mirror health](https://github.com/GreatHavoc/optional-medium/commit/146c3aa15e6af10216a17ecbd1e39b9a034f8513) - 2026-12-26
-- [ncm-research: Redesign GitHub Pages article with stats, ladder, and BLEU chart](https://github.com/GreatHavoc/ncm-research/commit/263e15284ceb62fba62059bc5569f8710d5c803d) - 2026-12-22
+- [ncm-research: Add unlisted YouTube demo link to GitHub Pages article](https://github.com/GreatHavoc/ncm-research/commit/b39272200eebe901712d7c44d365e56895142ec9) - 2026-12-28
+- [optional-medium: Update mirror health](https://github.com/GreatHavoc/optional-medium/commit/42b8d383a37de4f94d94a5ae2fc7664f0a2223e6) - 2026-12-27
 - [battle-training-air-bot: Sync repo to live bot v4: draft lance/warden/warden (68W-28L local, 14W-6L head-](https://github.com/GreatHavoc/battle-training-air-bot/commit/27a45072f64a4d25d38272fcb8607acd2435ce6b) - 2026-12-11
 - [RealTime-Object-Detection-Model: Add README for the object-detection demo](https://github.com/GreatHavoc/RealTime-Object-Detection-Model/commit/dd7a20050bbc07dedce1cd3014d2e409b9d4a80a) - 2026-11-17
 - [azure-agent-backend-case-study: Document the Azure AI agent control-plane architecture](https://github.com/GreatHavoc/azure-agent-backend-case-study/commit/1e89b8681dd421ef42cc0ee435864302284ff24d) - 2026-11-17
 - [AutFin: Ignore runtime data directory](https://github.com/GreatHavoc/AutFin/commit/106ef46634ff6f86f210643bc9a93138abd8ce0a) - 2026-11-17
 
 **Writing**
-- [What happens when a 120M NCM model races a 550B hosted translator](https://greathavoc.medium.com/what-happens-when-a-120m-ncm-model-races-a-550b-hosted-translator-816a87c1e904?source=rss-cd6d054e0c5a------2) - 2026-12-23
+- [What happens when a 120M NCM model races a 550B hosted translator](https://medium.com/it-chronicles/what-happens-when-a-120m-ncm-model-races-a-550b-hosted-translator-816a87c1e904?source=rss-cd6d054e0c5a------2) - 2026-12-23
 - [I Wired Snowflake’s Cortex Agents to My Front-End. Here’s Every Wall I Hit.](https://medium.com/it-chronicles/i-wired-snowflakes-cortex-agents-to-my-front-end-here-s-every-wall-i-hit-91a615ad4f9a?source=rss-cd6d054e0c5a------2) - 2026-04-04
 - [Beyond Bigger Context: Apple’s CLaRa Proposes a New Path for RAG](https://medium.com/write-a-catalyst/beyond-bigger-context-apples-clara-proposes-a-new-path-for-rag-5e917bac7923?source=rss-cd6d054e0c5a------2) - 2025-12-24
 <!-- activity:end -->
