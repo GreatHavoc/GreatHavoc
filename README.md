@@ -67,7 +67,7 @@ I build production RAG and agentic systems at Onelogica in India. I hold the Sno
 
 <!-- activity:start -->
 **Code**
-- [optional-medium: Update mirror health](https://github.com/GreatHavoc/optional-medium/commit/da96b6ad7ee78472260ccca8e2c18d91f94ea355) - 2026-12-30
+- [optional-medium: Update mirror health](https://github.com/GreatHavoc/optional-medium/commit/6ac62e15bb9856eab1d8782f07be59a66a5692cd) - 2026-12-31
 - [ncm-research: Add unlisted YouTube demo link to GitHub Pages article](https://github.com/GreatHavoc/ncm-research/commit/b39272200eebe901712d7c44d365e56895142ec9) - 2026-12-28
 - [battle-training-air-bot: Sync repo to live bot v4: draft lance/warden/warden (68W-28L local, 14W-6L head-](https://github.com/GreatHavoc/battle-training-air-bot/commit/27a45072f64a4d25d38272fcb8607acd2435ce6b) - 2026-12-11
 - [RealTime-Object-Detection-Model: Add README for the object-detection demo](https://github.com/GreatHavoc/RealTime-Object-Detection-Model/commit/dd7a20050bbc07dedce1cd3014d2e409b9d4a80a) - 2026-11-17
@@ -75,7 +75,7 @@ I build production RAG and agentic systems at Onelogica in India. I hold the Sno
 - [AutFin: Ignore runtime data directory](https://github.com/GreatHavoc/AutFin/commit/106ef46634ff6f86f210643bc9a93138abd8ce0a) - 2026-11-17
 
 **Writing**
-- [What happens when a 120M NCM model races a 550B hosted translator](https://medium.com/it-chronicles/what-happens-when-a-120m-ncm-model-races-a-550b-hosted-translator-816a87c1e904?source=rss-cd6d054e0c5a------2) - 2026-12-23
+- [What happens when a 120M NCM model races a 550B hosted translator](https://greathavoc.medium.com/what-happens-when-a-120m-ncm-model-races-a-550b-hosted-translator-816a87c1e904?source=rss-cd6d054e0c5a------2) - 2026-12-23
 - [I Wired Snowflake’s Cortex Agents to My Front-End. Here’s Every Wall I Hit.](https://medium.com/it-chronicles/i-wired-snowflakes-cortex-agents-to-my-front-end-here-s-every-wall-i-hit-91a615ad4f9a?source=rss-cd6d054e0c5a------2) - 2026-04-04
 - [Beyond Bigger Context: Apple’s CLaRa Proposes a New Path for RAG](https://medium.com/write-a-catalyst/beyond-bigger-context-apples-clara-proposes-a-new-path-for-rag-5e917bac7923?source=rss-cd6d054e0c5a------2) - 2025-12-24
 <!-- activity:end -->
